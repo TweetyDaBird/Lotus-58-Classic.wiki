@@ -13,3 +13,7 @@ Start with the basics.
 - Double and triple check that all things are oriented the right way, and the controller is in the right row of pins, etc.
 - You cannot use i2c and serial at the same time, only one of the two sets of solder bridges can be soldered.
 - Flash both controllers with the same firmware.
+
+If all else fails, ask questions, I'm happy to help. 
+
+Unfortunately though, since this is a DIY build, weather you have purchased a kit or sourced the parts yourself, please realize that this comes with no warranty, expressed or implied, and that all mistakes and extra costs for fixing them rests solely with you. 
