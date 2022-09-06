@@ -21,7 +21,7 @@ https://docs.qmk.fm/#/
 
 Having different firmware on either side can give you all sorts of strange behavior that can be hard to diagnose.
 
-** The build guide isn't matching the look on my PCB, or not matching my expectation.**
+**The build guide isn't matching the look on my PCB, or not matching my expectation.**
 The highest version number applies! 
 If you PCB has a higher version than the notes in this guide, it's very likely an updated and refined version, and as such its markings apply instead of the build guide. If it has a lower version number, and the guide is saying something other than the markings, the guide has either been updated to fix an issue with the PCB/PCB markings, and then that will be explicitly stated, or the guide is incomplete (Sorry, this happens!).
 
