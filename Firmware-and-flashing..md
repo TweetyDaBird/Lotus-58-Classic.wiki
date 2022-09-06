@@ -11,7 +11,8 @@ https://docs.qmk.fm/#/
 **Start with the basics.**
 - Work step by step and check one thing at the time. Trying to fix all errors at once is never helpful!
 - For most build related problems, start by unplugging the USB cable and diagnose before plugging things in again! Leaving something powered as it is behaving erratically usually means you end up damaging things worse in the end.
-- For a split keyboard, get each hand working on its own first, then move on to connecting them. Never plug/unplug the TRRS as the keyboard is powered/connected to USB, as this can damage things.
+- For a split keyboard, get each hand working on its own first, then move on to connecting them.
+- Never plug/unplug the TRRS as the keyboard is powered/connected to USB, as this can damage things.
 
 **If your keyboard isn't shown as connecting/able to flash, its most likely solder related.**
 - Double and triple check soldering to find bad solders, or short-circuits.
