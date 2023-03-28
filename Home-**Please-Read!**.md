@@ -11,4 +11,6 @@ Whenever you feel that the wiki is unclear, or you have trouble deciphering it, 
 
 https://discord.gg/G6QzcJQUnm
 
-**However!** To make on thing very clear, if the wiki does not explicitly state an instruction for your specific version, if the statement is general and meant to target multiple versions, and not matching your PCB or the silkscreen on your PCB, the silkscreen is correct and the wiki is considered incorrect/outdated. This will **always** apply. However many times the wiki is updated or clarified, the instructions written on the PCB with a higher version number is always the most current and most correct information. Disregarding the PCB silkscreen to follow the wiki instead is a *very bad idea* and you are at all times yourself responsible for the consequences of this!.
+**However!** To make on thing very clear, if the wiki does not explicitly state an instruction for your specific version, if the statement is general and meant to target multiple versions, and not matching your PCB or the silkscreen on your PCB, the silkscreen is correct and the wiki is considered incorrect/outdated. This will **always** apply. However many times the wiki is updated or clarified, the instructions written on the PCB with a higher version number is always the most current and most correct information. 
+
+Disregarding the PCB silkscreen to follow the wiki instead is a *very bad idea* and you are at all times yourself responsible for the consequences of doing this!
