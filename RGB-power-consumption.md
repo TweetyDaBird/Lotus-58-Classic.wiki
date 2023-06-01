@@ -35,19 +35,19 @@ Each RGB LED is 'smart' containing a small ship that communicates over the singl
 
 An since they cannot be 'switched' off, needing that power to be able to listen to the command to be turned on or lit up, they simply consume that power by being soldered onto the PCB. And they _try_ to consume that power the instant you plug that USB cable in.
 
+### RGB Glow, 12 SK6812 mini
+- Power consumption at idle: 12 * 6 mAh = 72 mAh
+- Power consumption at minimal brightness: 12 * 8 mAh = 96 mAh
+- Theoretical max consumption: 12 * 50 mAh = **600 mAh**
+- Reasonable consumption at 'normal' brightness: 12 * 10 mAh = 120 mAh
+
 ### Per-Key, 58 SK6812 mini-e
 - Power consumption at idle: 58 * 6 mAh = 348 mAh
 - Power consumption at minimal brightness: 58 * 8 mAh = 464 mAh
 - Theoretical max consumption: 58 * 50 mAh = **2900 mAh**
 - Reasonable consumption at 'normal' brightness: 58 * 10 mAh = **580 mAh**
 
-### Per-Key, 12 SK6812 mini
-- Power consumption at idle: 12 * 6 mAh = 72 mAh
-- Power consumption at minimal brightness: 12 * 8 mAh = 96 mAh
-- Theoretical max consumption: 12 * 50 mAh = **600 mAh**
-- Reasonable consumption at 'normal' brightness: 12 * 10 mAh = 120 mAh
-
-### Per-Key, 70 SK6812 mini & mini-e
+### Per-Key & RGB Glow, 70 SK6812 mini & mini-e
 - Power consumption at idle: 70 * 6 mAh = 420 mAh
 - Power consumption at minimal brightness: 70 * 8 mAh = **560 mAh**
 - Theoretical max consumption: 70 * 50 mAh = **3500 mAh**
