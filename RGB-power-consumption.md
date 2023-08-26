@@ -5,9 +5,9 @@ Obviously you should always build you Lotus the way you want it, and if you want
 ## General information
 Most DIY builds like the Lotus, split or otherwise, use a Pro Micro controller footprint. The classic Pro Micro uses an Atmel Atmega32u4 MCU, that has an USB 2.0 interface. 
 
-Upgrading it to a rp2040 based pin compatible controller like the Frood, Adafruits KB2040, or any other similar, it in-fact has an USB 1.1 interface instead, so a slight 'downgrade' in max supported speeds. 
+Upgrading it to a rp2040 based pin compatible controller like the Frood, Adafruits KB2040, or any other similar, it in-fact has an USB 1.1 interface instead, so a slight 'downgrade' in max supported speed, or actually bandwidth, which is the relevant change. 
 
-As for actually used data transfer speeds, this is completely irrelevant, as no keyboard will ever need any faster speed, and in no way will a keyboard ever need a USB 3.0 or faster connection, even if some keyboards commercial do use that standard today. 
+As for actually used data transfer speeds, this is completely irrelevant, as no keyboard will ever need all the bandwidth USB 1.1 offers, and in no way will a keyboard ever need or be able to use a USB 3.0 or faster connection, even if some keyboards commercial do use that standard today (They still use a slower/lower bandwidth connection, even if they use the newer protocol). 
 
 ## USB Specification and how they are (not?) followed
 The USB Specification (applied to power limits) in its simplest form means a USB device can negotiate it's required of power from the host in 100 mAh steps, and at handshake the host will never deliver more than 100 mAh. The port is then physically protected by a resettable fuse, that protects the PC from damage from a faulty device drawing too much power because of a short or other physical damage. 
@@ -18,6 +18,7 @@ That fuse is tripped if too much power is drawn, and the computer needs to be re
 - Max 500 mAh
 - Fused at nominally 500 mAh (500 + 10%, meaning 550 mAh) in reality somewhere 550-750 mAh
 - Easily accessible for DIY
+
 ### USB 3.x
 - Max 900 mAh
 - Fused at nominally 900 mAh (990 mAh) in reality most commonly 1000 mAh
