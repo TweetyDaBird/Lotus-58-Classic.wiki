@@ -51,7 +51,7 @@ An since they cannot be 'switched' off, needing that power to be able to listen 
 - Power consumption at 50% brightness: 464 mA
 - Power consumption at 75% brightness: 680 mA
 - Power consumption at 100% brightness: 812 mA
-- Actual 'safe' rightness value in QMK: 120
+- Actual 'safe' brightness value in QMK: 120
 
 ### Per-Key & RGB Glow, 70 SK6812 mini & mini-e
 - Power consumption at idle: 140 mA
@@ -60,7 +60,7 @@ An since they cannot be 'switched' off, needing that power to be able to listen 
 - Power consumption at 50% brightness: 560 mA
 - Power consumption at 75% brightness: 770 mA
 - Power consumption at 100% brightness: 980 mA
-- Actual 'safe' rightness value in QMK: 90
+- Actual 'safe' brightness value in QMK: 90
 
 Notice how almost _all_ the numbers for combined Glow and Per-Key RGB are above that 450 mAh threshold, and is very likely to overpower the fuse, and making the keyboard unusable? Even just at 25% it's getting close to the limit, and the actual usable value in QMK is quite low.
 
