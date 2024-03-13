@@ -32,37 +32,44 @@ The initial 100 mAh is literally supposed to be enough to start up the MCU and n
 So what happens if you solder on enough RGB LED's to consume more than those 450 mAh? Well, the fuse trips. Meaning you need to restart your computer. And once you do, and plug the keyboard in again, the cycle repeats. Indefinitely.
 
 ## SK6812 mini/mini-e power consumption
-Each RGB LED is 'smart' containing a small ship that communicates over the single data line. That means that even if totally switched of and black, it draws some power. The SK6812 mini/mini-e used on Lotus 58 has a typical power consumption of ~5-6 mAh at idle, and ~8-10 mAh when lit at low brightness. At max brightness, they _can_ consume as much as 50 mAh each.
+Each RGB LED is 'smart' containing a small ship that communicates over the single data line. That means that even if totally switched of and black, it draws some power. The SK6812 mini/mini-e used on Lotus 58 has a typical power consumption of ~1-2 mA at idle, and at max brightness, they are specified to consume 12 mA, but in reality at full white, they usually consume closer to 14 mA per RGB. (This seems to roughly equate to 2 mA + 12 mA / % of brightness).
 
 An since they cannot be 'switched' off, needing that power to be able to listen to the command to be turned on or lit up, they simply consume that power by being soldered onto the PCB. And they _try_ to consume that power the instant you plug that USB cable in.
 
 ### RGB Glow, 12 SK6812 mini
-- Power consumption at idle: 12 * 6 mAh = 72 mAh
-- Power consumption at minimal brightness: 12 * 8 mAh = 96 mAh
-- Theoretical max consumption: 12 * 50 mAh = **600 mAh**
-- Reasonable consumption at 'normal' brightness: 12 * 10 mAh = 120 mAh
+- Power consumption at idle: 24 mA
+- Theoretical max consumption: 148 mA
+- Power consumption at 25% brightness: 60 mA
+- Power consumption at 50% brightness: 96 mA
+- Power consumption at 75% brightness: 132 mA
+- Power consumption at 100% brightness: 168 mA
 
 ### Per-Key, 58 SK6812 mini-e
-- Power consumption at idle: 58 * 6 mAh = 348 mAh
-- Power consumption at minimal brightness: 58 * 8 mAh = 464 mAh
-- Theoretical max consumption: 58 * 50 mAh = **2900 mAh**
-- Reasonable consumption at 'normal' brightness: 58 * 10 mAh = **580 mAh**
+- Power consumption at idle: 116 mA
+- Theoretical max consumption: 696 mA
+- Power consumption at 25% brightness: 290 mA
+- Power consumption at 50% brightness: 464 mA
+- Power consumption at 75% brightness: 680 mA
+- Power consumption at 100% brightness: 812 mA
+- Actual 'safe' rightness value in QMK: 120
 
 ### Per-Key & RGB Glow, 70 SK6812 mini & mini-e
-- Power consumption at idle: 70 * 6 mAh = 420 mAh
-- Power consumption at minimal brightness: 70 * 8 mAh = **560 mAh**
-- Theoretical max consumption: 70 * 50 mAh = **3500 mAh**
-- Reasonable consumption at 'normal' brightness: 70 * 10 mAh = **700 mAh**
+- Power consumption at idle: 140 mA
+- Theoretical max consumption: 840 mA
+- Power consumption at 25% brightness: 350 mA
+- Power consumption at 50% brightness: 560 mA
+- Power consumption at 75% brightness: 770 mA
+- Power consumption at 100% brightness: 980 mA
+- Actual 'safe' rightness value in QMK: 90
 
-Notice how almost _all_ the numbers for combined Glow and Per-Key RGB are above that 450 mAh threshold, and is very likely to overpower the fuse, and making the keyboard unusable? Even just at 'idle' it is close to the limit, and the expected 'normal' number is close to the upper possible limit of 
-computers/ports following the spec rather loosely.
+Notice how almost _all_ the numbers for combined Glow and Per-Key RGB are above that 450 mAh threshold, and is very likely to overpower the fuse, and making the keyboard unusable? Even just at 25% it's getting close to the limit, and the actual usable value in QMK is quite low.
 
-And while the expected 'normal' consumption for Per-Key is in-fact also over the limit, meaning on a computer/USB port that follows the spec strictly, it _might_ overpower the fuse, it's fairly unlikely to be an issue in the real world.
+And while the expected 'safe' value for just Per-Key is also low, it's at least real world usable.
 
-The potential max for all scenarios are however ridiculous. Not only would you likely damage your retinas trying to look at your keyboard, and possibly melt the PCB traces to supply that power, even the lowly Glow example is well above what a typical USB port will tolerate. 
+The potential max for all scenarios are however ridiculous. Not only would you likely damage your retinas trying to look at your keyboard, and possibly melt the PCB traces to supply that power. 
 
 ## But I can limit the power draw in QMK! No problem!
-Sure, it's entirely possible to put a line of code in there to limit the max brightness, keeping that 'normal' figure lower. But QMK can't do anything about the power needed to simply light the RGB's up at a dim glow. 
+Sure, it's entirely possible to put a line of code in there to limit the max brightness, keeping that 'safe' value lower. But QMK can't do anything about the power needed to simply light the RGB's up at a dim glow. 
 
 And limiting the max brightness in software also changes the dynamic brightness, making the adjustment you have a lot less effective, meaning you are stuck with dim and dimmer, not really useful brightness's.
 
