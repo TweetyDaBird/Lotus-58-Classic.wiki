@@ -1,6 +1,8 @@
 # RGB power consumption
 ### Or why you probably shouldn't build a Lotus 58 with both RGB Glow and Per-Key RGB
-Obviously you should always build you Lotus the way you want it, and if you want more RGB, that's the way you should build it. But it's a good thing to know why it's not the recommended way, and why I will not build a Lotus to a customer with _both_ soldered in place if ordered through my build service.
+Obviously you should always build you Lotus the way you want it, and if you want more RGB, that's the way you should build it. But it's a good thing to know why it's not the recommended way, and why I will not build a Lotus to a customer with _both_ soldered in place and active at the same time if ordered through my build service.
+
+This is why the newest versions of the PCB selects _either_ Glow or Per-Key RGB with a switch.
 
 ## General information
 Most DIY builds like the Lotus, split or otherwise, use a Pro Micro controller footprint. The classic Pro Micro uses an Atmel Atmega32u4 MCU, that has an USB 2.0 interface. 
