@@ -77,3 +77,4 @@ And limiting the max brightness in software also changes the dynamic brightness,
 
 # In conclusion.
 ### Do whatever you like. But I recommend picking ONE out of the two.
+Or simply using  a version that can select one at the time.
